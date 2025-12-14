@@ -1,0 +1,8 @@
+langchain 
+langchain-text-splitters 
+langchain-core 
+langchain-community 
+pdfplumber 
+langchain-huggingface 
+chromadb 
+langchain-classic
